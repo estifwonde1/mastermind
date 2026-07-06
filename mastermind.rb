@@ -47,15 +47,22 @@ class Game
     end
        
               
-    # end
+
     def random(shuffle)
         @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
         random_four=color.sample(4)
         puts random_four.join(' ')
     end
-    def select(breake)
+    def player_1(breaker)
+
+
+    end
+    def player_2(maker)
+        
         
     end
+    
+    
     
 end
 h = Game.new
