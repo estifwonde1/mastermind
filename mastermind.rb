@@ -15,12 +15,7 @@ module Setup
         print '● '.white
         puts ""
     end
-    def correct
-        
-    end
-    def postion
-        
-    end
+     
     def table_set
         header =['colors','correct','position']
         rows = [['colors','correct','postion'],
@@ -46,8 +41,6 @@ class Game
         @breaker = breaker
         @maker = maker
     end
-       
-              
 
     def random(shuffle)
         @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
@@ -59,21 +52,16 @@ class Game
         correct = []  
         @secret_code.each_with_index do |color , i|
            if @guess[i]==color
-            correct.push(i)      
+            correct.push(i)
            end
        end
-
-
 
     end
     def player_2(maker)
         puts "make a guess"
         @guess = gets.chomp.split(' ')
         
-    end
-    
-    
-    
+    end    
 end
 h = Game.new
 h.color_dots
