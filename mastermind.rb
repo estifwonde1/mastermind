@@ -41,9 +41,10 @@ class Game
     attr_accessor :color, :correct ,:position,:breaker,:maker
     include Rules
     include Setup
+    
     def initialize(breaker,maker)
-        :breaker = a
-        :maker = b
+        @breaker = breaker
+        @maker = maker
     end
        
               
@@ -51,14 +52,23 @@ class Game
     def random(shuffle)
         @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
         random_four=color.sample(4)
+        @secret_code = random_four
         puts random_four.join(' ')
     end
     def player_1(breaker)
+        correct = []  
+        @secret_code.each_with_index do |color , i|
+           if @guess[i]==color
+            correct.push(i)      
+           end
+       end
+
 
 
     end
     def player_2(maker)
-        
+        puts "make a guess"
+        @guess = gets.chomp.split(' ')
         
     end
     
