@@ -1,8 +1,7 @@
 require 'colorize'
 require 'tty-table'
 module Rules
-
-    
+   
 end
 module Setup
     def color_dots
@@ -55,7 +54,6 @@ class Game
             correct.push(i)
            end
        end
-
     end
     def player_2(maker)
         puts "make a guess"
