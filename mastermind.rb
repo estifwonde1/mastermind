@@ -49,9 +49,11 @@ class Game
     end
     def player_1(breaker)
         correct = []  
-        @secret_code.each_with_index do |color , i|
+        @secret_code.each_with_index do |color, i|
            if @guess[i]==color
             correct.push(i)
+           elsif
+            
            end
        end
     end
