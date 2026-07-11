@@ -39,13 +39,15 @@ class Game
     def initialize(breaker,maker)
         @breaker = breaker
         @maker = maker
+        @secret_code = []
+        @guess = []
     end
 
     def random(shuffle)
         @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
         random_four=color.sample(4)
         @secret_code = random_four
-        
+        # puts random_four.join(' ')
     end
     def player_1(breaker)
         correct = 0
@@ -54,7 +56,7 @@ class Game
             if @guess[i]==color
                 correct += 1
                 puts "u have correctly guessed the correct colors "
-            elsif @guess[i] in color 
+            elsif @guess[i].include?(color)
                 positon += 1
             else
                 puts "try again"
