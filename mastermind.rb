@@ -55,12 +55,14 @@ class Game
         @secret_code.each_with_index do |color, i|
             if @guess[i]==color
                 correct += 1
-                puts "u have correctly guessed the correct colors "
+                
             elsif @guess[i].include?(color)
                 positon += 1
             else
                 puts "try again"
             end
+        if correct == 4 
+            puts = "congratulation u cracked the code"
 
         end
     end
