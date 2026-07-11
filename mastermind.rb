@@ -45,25 +45,33 @@ class Game
         @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
         random_four=color.sample(4)
         @secret_code = random_four
-        puts random_four.join(' ')
+        
     end
     def player_1(breaker)
-        correct = []  
+        correct = 0
+        positon = 0
         @secret_code.each_with_index do |color, i|
-           if @guess[i]==color
-            correct.push(i)
-           elsif
-            
-           end
-       end
+            if @guess[i]==color
+                correct += 1
+                puts "u have correctly guessed the correct colors "
+            elsif @guess[i] in color 
+                positon += 1
+            else
+                puts "try again"
+            end
+
+        end
     end
     def player_2(maker)
         puts "make a guess"
         @guess = gets.chomp.split(' ')
+       
         
     end    
 end
-h = Game.new
+h = Game.new("breaker","maker")
 h.color_dots
 h.table_set
 h.random('color')
+h.player_2("maker")
+h.player_1("breaker")
