@@ -44,10 +44,9 @@ class Game
     end
 
     def random(shuffle)
-        @color = ['●'.white,'●'.grey,'●'.yellow,'●'.blue,'●'.red,'●'.green] 
-        random_four=color.sample(4)
-        @secret_code = random_four
-        # puts random_four.join(' ')
+        @color = ['white','grey','yellow','blue','red','green']  
+        @secret_code = color.sample(4)
+       
     end
     def player_1(breaker)
         correct = 0
@@ -56,15 +55,21 @@ class Game
             if @guess[i]==color
                 correct += 1
                 
-            elsif @guess[i].include?(color)
+            elsif @guess.include?(color)
                 positon += 1
+                
             else
+                
                 puts "try again"
+               
             end
+            
         if correct == 4 
             puts "congratulation u cracked the code"
 
         end
+        end
+        puts positon
     end
     def player_2(maker)
         puts "make a guess"
