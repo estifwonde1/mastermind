@@ -62,13 +62,14 @@ class Game
                 puts "try again"
             end
         if correct == 4 
-            puts = "congratulation u cracked the code"
+            puts "congratulation u cracked the code"
 
         end
     end
     def player_2(maker)
         puts "make a guess"
         @guess = gets.chomp.split(' ')
+        
        
         
     end    
